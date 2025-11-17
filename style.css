@@ -44,7 +44,7 @@ nav a {
 }
 
 .services {
-    background-color: #d4a3a5; 
+    background-color:#2b1b11; 
     padding: 40px;
     line-height: 1.1;
 }
@@ -55,7 +55,7 @@ nav a {
 }
 
 .team {
-    background-color:#d4a3a5; 
+    background-color:#2b1b11; 
     padding: 40px;
     display: flex;
     justify-content: space-around;
@@ -69,7 +69,7 @@ nav a {
     width: 200px;
     height: 200px;
     margin-bottom: 10px;
-    border-radius: 10px;
+    border-radius: 50%;
 }
 
 .team p {
@@ -79,9 +79,13 @@ nav a {
 }
 
 .contact {
-    background-color: #d4a3a5; 
+    background-color: #2b1b11; 
     padding: 40px;
     color: #ffffff; 
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
 }
 
 .contact input, .contact textarea {
@@ -93,22 +97,22 @@ nav a {
 }
 
 .contact button {
-    background-color: #FF0000; 
-    color: #FF0000;
+    background-color: #ffffff; 
+    color: #876464;
     padding: 10px 20px;
     border: none;
     cursor: pointer;
 }
 
 footer {
-    background-color: #FFA500; 
+    background-color: #937c67; 
     text-align: center;
     padding: 20px;
     font-family: "Comic Sans MS", cursive;
 }
 
 footer a {
-    color: #00FFFF;
+    color: #744126;
     text-decoration: none;
     margin: 0 5px;
 }
